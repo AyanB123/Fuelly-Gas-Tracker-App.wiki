@@ -28,6 +28,8 @@ GasStationVisits (collection)
 > > carbonFootprintEmission (integer)
 > > visitLocation (string
 
+### Rough Uml MockUp
+![image](https://user-images.githubusercontent.com/75422121/230771096-075bb75a-5e0d-47e6-9d0a-198019154795.png)
 
 
 
